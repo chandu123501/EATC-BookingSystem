@@ -1,0 +1,4 @@
+#BlueJ class context
+comment0.target=BookingStatus
+comment0.text=\r\n\ Status\ of\ a\ booking.\ A\ booking\ starts\ as\ BOOKED\ and\ can\ be\ changed,\r\n\ marked\ as\ attended\ at\ check-in,\ or\ cancelled.\r\n
+numComments=1

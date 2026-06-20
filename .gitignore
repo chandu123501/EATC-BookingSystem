@@ -1,11 +1,3 @@
-# Compiled Java class files
-*.class
-
-# BlueJ context files
-*.ctxt
-
-# Generated Javadoc
-/doc/
 
 # OS / editor files
 .DS_Store

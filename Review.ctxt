@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=Review
+comment0.text=\r\n\ A\ student's\ review\ and\ rating\ of\ a\ lesson\ they\ attended.\ The\ rating\ must\ be\r\n\ between\ 1\ (very\ dissatisfied)\ and\ 5\ (very\ satisfied).\r\n\r\n\ @author\ Chandrakanth\ Chilukuri\r\n
+comment1.params=student\ lesson\ rating\ comment
+comment1.target=Review(Student,\ Lesson,\ int,\ java.lang.String)
+comment1.text=\r\n\ Create\ a\ review.\ The\ rating\ is\ checked\ here\ so\ an\ out-of-range\ value\ can\r\n\ never\ be\ stored.\r\n\r\n\ @param\ student\ the\ student\ writing\ the\ review\r\n\ @param\ lesson\ \ the\ lesson\ being\ reviewed\r\n\ @param\ rating\ \ a\ rating\ from\ 1\ to\ 5\r\n\ @param\ comment\ a\ written\ comment\ (null\ is\ stored\ as\ an\ empty\ string)\r\n
+comment2.params=
+comment2.target=Student\ getStudent()
+comment2.text=@return\ the\ student\ who\ wrote\ the\ review
+comment3.params=
+comment3.target=Lesson\ getLesson()
+comment3.text=@return\ the\ lesson\ being\ reviewed
+comment4.params=
+comment4.target=int\ getRating()
+comment4.text=@return\ the\ rating,\ from\ 1\ to\ 5
+comment5.params=
+comment5.target=java.lang.String\ getComment()
+comment5.text=@return\ the\ written\ comment\ (never\ null)
+comment6.params=
+comment6.target=java.lang.String\ toString()
+numComments=7

@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=ReportGenerator
+comment0.text=\r\n\ Builds\ the\ two\ reports\ asked\ for\ in\ the\ brief\:\ students\ and\ average\ rating\r\n\ per\ lesson,\ and\ the\ subject\ that\ earned\ the\ most\ money.\ Each\ report\ has\ an\r\n\ all-time\ version\ and\ a\ date-range\ version\ (used\ for\ the\ "after\ four\ weekends"\r\n\ reports).\ Reporting\ is\ a\ separate\ class\ so\ it\ is\ kept\ apart\ from\ the\ booking\r\n\ logic.\r\n\r\n\ @author\ Chandrakanth\ Chilukuri\r\n
+comment1.params=centre
+comment1.target=ReportGenerator(TuitionCentre)
+comment1.text=\r\n\ Create\ a\ report\ generator\ for\ a\ tuition\ centre.\r\n\r\n\ @param\ centre\ the\ centre\ to\ report\ on\r\n
+comment2.params=
+comment2.target=java.lang.String\ generateLessonReport()
+comment2.text=\r\n\ Report\ 1,\ all\ lessons\:\ how\ many\ students\ per\ lesson\ and\ the\ average\ rating.\r\n\r\n\ @return\ the\ formatted\ report\r\n
+comment3.params=from\ to
+comment3.target=java.lang.String\ generateLessonReport(java.time.LocalDate,\ java.time.LocalDate)
+comment3.text=\r\n\ Report\ 1\ for\ lessons\ that\ fall\ within\ a\ date\ range\ (inclusive).\ This\ is\r\n\ the\ version\ used\ to\ report\ on\ a\ specific\ period\ such\ as\ the\ first\ four\r\n\ weekends.\r\n\r\n\ @param\ from\ the\ first\ date\ to\ include\r\n\ @param\ to\ \ \ the\ last\ date\ to\ include\r\n\ @return\ the\ formatted\ report\ for\ that\ period\r\n
+comment4.params=
+comment4.target=java.lang.String\ generateHighestIncomeReport()
+comment4.text=\r\n\ Report\ 2,\ all\ sessions\:\ which\ subject\ generated\ the\ most\ income.\r\n\r\n\ @return\ the\ formatted\ report\r\n
+comment5.params=from\ to
+comment5.target=java.lang.String\ generateHighestIncomeReport(java.time.LocalDate,\ java.time.LocalDate)
+comment5.text=\r\n\ Report\ 2\ for\ lessons\ that\ fall\ within\ a\ date\ range\ (inclusive)\:\ which\r\n\ subject\ generated\ the\ most\ income\ in\ that\ period.\r\n\r\n\ @param\ from\ the\ first\ date\ to\ include\r\n\ @param\ to\ \ \ the\ last\ date\ to\ include\r\n\ @return\ the\ formatted\ report\ for\ that\ period\r\n
+numComments=6
